@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorteador de Números</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>Sorteador de números</h1>
+      <p class="subtitle">Gere números aleatórios</p>
+    </header>
+
+    <!-- Resultado -->
+    <div class="result-box" id="resultBox">
+      <p class="result-label">Número sorteado</p>
+      <div class="result-number" id="display">?</div>
+    </div>
+
+    <!-- Configurações de intervalo -->
+    <div class="config">
+      <div class="input-group">
+        <label for="minVal">Número mínimo</label>
+        <input type="number" id="minVal" value="1">
+      </div>
+      <div class="input-group">
+        <label for="maxVal">Número máximo</label>
+        <input type="number" id="maxVal" value="100">
+      </div>
+    </div>
+
+    <!-- Quantidade -->
+    <div class="qty-row">
+      <span class="qty-label">Quantos números sortear?</span>
+      <div class="qty-controls">
+        <button class="qty-btn" id="qtyMinus">−</button>
+        <span id="qtyVal">1</span>
+        <button class="qty-btn" id="qtyPlus">+</button>
+      </div>
+    </div>
+
+    <!-- Mensagem de erro -->
+    <p class="error-msg" id="errorMsg"></p>
+
+    <!-- Botão principal -->
+    <button class="btn-sortear" id="sortBtn">🎲 Sortear</button>
+
+    <!-- Histórico -->
+    <div class="history-box">
+      <div class="history-header">
+        <span>Histórico de sorteios</span>
+        <button class="btn-clear" id="clearBtn">Limpar</button>
+      </div>
+      <div class="history-list" id="history">
+        <span class="history-empty">Nenhum sorteio realizado ainda</span>
+      </div>
+    </div>
+
+  </div>
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
